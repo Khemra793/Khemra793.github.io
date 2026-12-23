@@ -17,8 +17,8 @@ const serif = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "H&K — Shop",
-  description: "A full-stack sample store with catalog, cart, and checkout API.",
+  title: "H&K — Curated Objects",
+  description: "Cameras, watches, fragrance and considered accessories.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -31,7 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div aria-hidden className="light-lines" />
         <CartProvider products={products}>
           <Header />
-          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6">
+          <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-8 sm:py-10">
             {children}
           </main>
           <Footer />

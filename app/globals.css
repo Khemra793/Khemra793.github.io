@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f5f7fb;
-  --foreground: #0f172a;
-  --ink: #0f172a;
-  --muted: #475569;
-  --line: #d7deea;
-  --surface: #ffffff;
-  --surface-soft: #eef3ff;
-  --accent: #146ef5;
-  --accent-hover: #0d56c7;
-  --accent-strong: #0a2e72;
+  --background: #f7f3ea;
+  --foreground: #1d1a16;
+  --ink: #1d1a16;
+  --muted: #756f64;
+  --line: #ddd4c4;
+  --surface: #fffdf8;
+  --surface-soft: #eee7da;
+  --accent: #9d2434;
+  --accent-hover: #7d1926;
+  --accent-strong: #171714;
   --grid-size: 32px;
 }
 
@@ -24,7 +24,10 @@
 body {
   position: relative;
   overflow-x: hidden;
-  background: #ffffff;
+  background:
+    radial-gradient(circle at 12% 0%, rgb(157 36 52 / 0.055), transparent 28rem),
+    linear-gradient(135deg, rgb(255 255 255 / 0.38), transparent 38%),
+    var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
 }
@@ -35,6 +38,7 @@ body {
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
+  display: none;
   background:
     repeating-linear-gradient(
       to right,
@@ -99,8 +103,8 @@ body {
 
 .soft-grid {
   background-image:
-    linear-gradient(to right, rgb(20 110 245 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(20 110 245 / 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgb(23 23 20 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(23 23 20 / 0.035) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
@@ -114,7 +118,7 @@ body {
 }
 
 .reveal-up {
-  animation: reveal-up 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: reveal-up 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .reveal-delay-1 {

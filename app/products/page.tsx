@@ -20,15 +20,15 @@ export default async function ProductsPage({
 
   return (
     <div className="space-y-8 pb-8">
-      <div className="reveal-up soft-grid relative overflow-hidden rounded-[2rem] border border-[var(--line)] bg-[var(--surface)]/80 p-6 sm:p-8">
+      <div className="reveal-up soft-grid relative overflow-hidden border border-[var(--line)] bg-[var(--surface)] p-6 sm:p-8">
         <div className="pointer-events-none absolute -right-14 -top-16 h-48 w-48 rounded-full bg-[var(--accent)]/14 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-20 left-24 h-52 w-52 rounded-full bg-cyan-300/18 blur-3xl" />
         <div className="relative">
           <p className="text-xs uppercase tracking-[0.24em] text-[var(--muted)]">
             Product index
           </p>
-          <h1 className="mt-2 font-serif text-4xl text-[var(--accent-strong)] sm:text-5xl">
-            Discover your next favorite item.
+          <h1 className="mt-2 font-serif text-5xl text-[var(--accent-strong)] sm:text-6xl">
+            The collection
           </h1>
           <p className="mt-3 max-w-2xl text-[var(--muted)]">
             Filter by category or search. Data comes from{" "}
